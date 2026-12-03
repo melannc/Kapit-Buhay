@@ -4,7 +4,7 @@
 
 🏆 **Best Narrative Award, Asia Game Talent Showcase 2026** (Bangkok, Thailand)
 
-<!-- Add a banner or gameplay GIF here: ![Gameplay](docs/gameplay.gif) -->
+![Gameplay](Media/banner.jpg)
 
 **[Play on itch.io](https://handurawstudios.itch.io/kapit-buhay)** · **[Watch the trailer](https://youtu.be/a2L-R-vL21w)**
 
@@ -30,11 +30,11 @@ Kapit Buhay is a Unity narrative game that raises awareness about poverty in the
 <!-- Put images in a docs/ folder, then link them here -->
 | | |
 |---|---|
-| ![Screenshot 1](docs/screenshot1.png) | ![Screenshot 2](docs/screenshot2.png) |
+| ![Screenshot 1](Media/ss1.png) | ![Screenshot 2](Media/ss2.png) | ![Screenshot 2](Media/ss3.png) |
 
 ## Built With
 
-- Unity `ADD_VERSION`
+- Unity `6000.2.12f1`
 - C#
 - Photoshop
 
@@ -65,8 +65,8 @@ I'm Axel Esguerra. On Kapit Buhay, I:
    ```bash
    git clone https://github.com/melannc/Kapit-Buhay.git
    ```
-3. Open the project folder in Unity Hub using Unity `ADD_VERSION`.
-4. Wait for the first import, then open `ADD_MAIN_SCENE_PATH` and press **Play**.
+3. Open the project folder in Unity Hub using Unity `6000.2.12f1`.
+4. Wait for the first import, then open `Assets/Scenes/SceneBooter.unity` and press **Play**.
 
 
 ## Usage
