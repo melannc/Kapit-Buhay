@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39cc6c9006372bc42bbb4f93a28f5825, type: 3}
+  m_Name: TrashLarge
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: trash_large
+  itemName: Large trash
+  icon: {fileID: 0}
+  worldPrefab: {fileID: 6870909264702337584, guid: eca5629f6640e8d4fba9f047a848bd89, type: 3}
+  itemType: 2
+  hungerRestoreAmount: 0
+  trashSize: 2
+  capacityCost: 20
+  cashValue: 15

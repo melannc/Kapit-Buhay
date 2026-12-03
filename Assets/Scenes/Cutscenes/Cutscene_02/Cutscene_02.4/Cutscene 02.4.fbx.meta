@@ -1,0 +1,265 @@
+fileFormatVersion: 2
+guid: ceadf082e905ea747a0e7f0e4b4f685c
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_body_ai_mat
+    second: {fileID: 2100000, guid: 43ad32a358ba0ff4096e19dd44662b8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_eyes_AI_mat
+    second: {fileID: 2100000, guid: eeeda21e321142843b88c73e64d4c045, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_face_ai_mat
+    second: {fileID: 2100000, guid: 187df6100e3c40644b3431eebd3db165, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_hat_ai_mat
+    second: {fileID: 2100000, guid: 175c4b7ca5bd44145906bd7eb9e3cfd2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_hat_damit_ai_mat
+    second: {fileID: 2100000, guid: af9f79e8ea574bd42a5ac84cb4845275, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_npc5_ma_pasted__lambert12
+    second: {fileID: 2100000, guid: 49e273f3f9d8a554ab6d9dd0b64b365a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_pasted__lambert11
+    second: {fileID: 2100000, guid: ddf9a2d24761d4f4b83f3f961b047ddf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_pasted__lambert12
+    second: {fileID: 2100000, guid: 1f416d50de687d043acf22a0e220929b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_pasted__lambert14
+    second: {fileID: 2100000, guid: 65bb1a9a1e8ad80479156f29f029cee1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: crew_01_ma_NEW_pasted__lambert15
+    second: {fileID: 2100000, guid: ea7c950277743584ba4153960ee0d7c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_body_AI_mat
+    second: {fileID: 2100000, guid: 92bd0cc2832a25f45a25b0abab21272c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_eyebrows_AI_mat
+    second: {fileID: 2100000, guid: 1b08c3c17f61ed64bb8cf5976a284550, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_eyes_mat
+    second: {fileID: 2100000, guid: b971b9cffd9c4cc4c853b9ff6e173b7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_hair_AI_mat
+    second: {fileID: 2100000, guid: b6e681c8665931449bf680be5cc71204, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_pasted__lambert2
+    second: {fileID: 2100000, guid: baa3d631adf5fed4497a222bb60b2b02, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_slippers_brown
+    second: {fileID: 2100000, guid: 5f85f72534825e14fb2879664edf880b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_slippers_white
+    second: {fileID: 2100000, guid: 01db8c66f2c244e48acbcc123daa7608, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_slippers_yellow
+    second: {fileID: 2100000, guid: db5e37a3dbbb7e34fbec33ff9b09c8e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_teeth_mat
+    second: {fileID: 2100000, guid: 7007f7d03e5d55240b3b0d5ed1c6f3a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_lambert11
+    second: {fileID: 2100000, guid: ddb302e15dddb34429df46db18d0d5a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_lambert12
+    second: {fileID: 2100000, guid: 22fac676f15cc8c45bbd05969890f42c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_lambert14
+    second: {fileID: 2100000, guid: 0bd1adc0aae07ef42974d47fa917f165, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_lambert15
+    second: {fileID: 2100000, guid: f17056fdf2f7c4c4f886264709372057, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_pasted__lambert2
+    second: {fileID: 2100000, guid: 616253fae8cf0e54099d265c79865b11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_pasted__toto_body_mat
+    second: {fileID: 2100000, guid: 5c532805f8e422e43a3caa90ec1ee792, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_toto_eyebrows_mat
+    second: {fileID: 2100000, guid: d09a81604b61b74468680e282aba4acd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_toto_eyes_mat
+    second: {fileID: 2100000, guid: a5d75bb952193a94e9f3b51329c4fd12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_toto_hair_mat
+    second: {fileID: 2100000, guid: 283eced58d476034fafc32031ecd4be6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pera100_Texture
+    second: {fileID: 2100000, guid: 4c2500db05a8b064fac4ac0ccd9af88a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pera20_Texture
+    second: {fileID: 2100000, guid: 1270e73f7d0ae7840a6d994c7657837b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pera50_Texture
+    second: {fileID: 2100000, guid: bce7d60b03444e042a4b4abc44bd44df, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 4.2
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 4.2
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

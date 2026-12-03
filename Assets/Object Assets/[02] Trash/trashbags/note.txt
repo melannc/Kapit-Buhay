@@ -1,0 +1,3 @@
+you can assign any of these BaseColor to any of the trashbag models
+
+except to the stripes, it can only be applied to trashbag1

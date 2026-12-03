@@ -1,0 +1,409 @@
+fileFormatVersion: 2
+guid: 760cbdb8d53c3f64d8749583474ba7d9
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_body_AI_mat
+    second: {fileID: 2100000, guid: a73d6f2e5e33edf428975f76084348d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_eyes_AI_mat
+    second: {fileID: 2100000, guid: 98a83b2a46b5aa44eb7b82e25dc10ed5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_face_AI_mat
+    second: {fileID: 2100000, guid: e4c578e1e8e97c044b39404066e87039, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_hair_AI_mat
+    second: {fileID: 2100000, guid: 691d74c59a21fa24b8f6dd8541b313ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_pasted__lambert2
+    second: {fileID: 2100000, guid: 6299d555a6f15274c9e16a52bd80b5dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_slippers_brown
+    second: {fileID: 2100000, guid: 360ed49339c14e044809a518c91fd6b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_slippers_white
+    second: {fileID: 2100000, guid: f0a2ce778f977cd469482c5d61ee928a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_slippers_yellow
+    second: {fileID: 2100000, guid: 08b6a2b6ef1c99f45ab932e2dfa518cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_angela_teeth_mat
+    second: {fileID: 2100000, guid: 19474b8d6fbbfb447b1bb74fdd329d70, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_body_AI_mat
+    second: {fileID: 2100000, guid: 5add853bb80fefa4c834c1352d4b3d63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_eyebrows_AI_mat
+    second: {fileID: 2100000, guid: 74cc0852cd3586647813bd409d5a1dc6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_eyes_mat
+    second: {fileID: 2100000, guid: 7fdee9ae97f69bb4faccc71644d3699e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_hair_AI_mat
+    second: {fileID: 2100000, guid: 36fbeb0282d29894294ecd8960eee94b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_pasted__lambert2
+    second: {fileID: 2100000, guid: 362ed2d9bbf96814396c9beb7d284f37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_slippers_brown
+    second: {fileID: 2100000, guid: 3b79d47057c0f7b4185f2029473e2168, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_slippers_white
+    second: {fileID: 2100000, guid: 96d09aa6df5336b4595930221c7474d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_slippers_yellow
+    second: {fileID: 2100000, guid: deb06aedddac3064ba6eb0d7ce174031, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_kuyaBoi_teeth_mat
+    second: {fileID: 2100000, guid: 5ce01e80e8275e64f926e5c1faff6cbb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_body_AI_mat
+    second: {fileID: 2100000, guid: 4bc14e00f4393594db95e8d3b099ed17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_eyebrows_AI_mat
+    second: {fileID: 2100000, guid: 180ebd4a90c57c84a9e6d1ffdee83032, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_eyes_AI_mat
+    second: {fileID: 2100000, guid: 4c7040025200e7a4392f04468b4fa208, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_hair_AI_mat
+    second: {fileID: 2100000, guid: 36aa91f7d63a8574897d938a46cd90d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_hairtie_AI_mat
+    second: {fileID: 2100000, guid: ba8e13066d3f2de4f951bb37b50016bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_pasted__lambert2
+    second: {fileID: 2100000, guid: eae47d79190655d4cb5b6b0e52658ef4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_slippers_brown
+    second: {fileID: 2100000, guid: fb0743d149e00794a9a21772ae415981, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_slippers_white
+    second: {fileID: 2100000, guid: e234ab94c8976b04184413eebcf3ee5d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_slippers_yellow
+    second: {fileID: 2100000, guid: 4c28aec636b8d124ea60d296e8f4af8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_nanayMaribel_teeth_mat
+    second: {fileID: 2100000, guid: 07d6ff7be677dca459516a45c7e2b0d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_lambert11
+    second: {fileID: 2100000, guid: bb07e017cd0028445a41c9bc21fee555, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_lambert12
+    second: {fileID: 2100000, guid: b16323ce12f76cc48895621c3ea1c082, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_lambert14
+    second: {fileID: 2100000, guid: e2844dd560513a445a8352d8ee372420, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_lambert15
+    second: {fileID: 2100000, guid: 608060e284b7ed84e871c19d8d740289, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_pasted__lambert2
+    second: {fileID: 2100000, guid: 05ece9df63484ac47b0844a2c1226d5d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_pasted__toto_body_mat
+    second: {fileID: 2100000, guid: fa636f9c66fbd16408a1a747800ba485, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_toto_eyebrows_mat
+    second: {fileID: 2100000, guid: 9310ab6524165f0479df8e0389c64887, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_toto_eyes_mat
+    second: {fileID: 2100000, guid: b7bbd4e9ea153d6419e78f07541d41a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cutscene_master_file_toto_toto_hair_mat
+    second: {fileID: 2100000, guid: e52ec3a170bba1146af9b0108571f264, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: junjun_ma_body_AI_mat
+    second: {fileID: 2100000, guid: d8c1a26ff0ceec14eaf56a71dadc64ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: junjun_ma_eyebrows_AI_mat
+    second: {fileID: 2100000, guid: 7bff3ab5fe39742479d2c13b5fb9475b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: junjun_ma_eyes_AI_mat
+    second: {fileID: 2100000, guid: a8eb41f08cd047841a6aef84e47dccf2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: junjun_ma_face_AI_mat
+    second: {fileID: 2100000, guid: 5e3497a137fcaf44b8441baef0775e89, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: junjun_ma_hair_AI_mat
+    second: {fileID: 2100000, guid: 2e8e663b46015f14e9c323894607fc81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: junjun_ma_lambert2
+    second: {fileID: 2100000, guid: af158fb888aba7d4ba8827f6dd005c0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: junjun_ma_teeth_mat
+    second: {fileID: 2100000, guid: 56a02cf7536e81942b8207fb03d954ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: nail_lamb_mat
+    second: {fileID: 2100000, guid: d8f9e31a2275c634b813be8a0f61992f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plywood_1_lamb_mat
+    second: {fileID: 2100000, guid: 82cbe12a3ca01724791d5e6a56b39861, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plywood_1_mat_2
+    second: {fileID: 2100000, guid: 8a263cbcbdfabc24db20fd6423fa6fa3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheel_lamb_mat
+    second: {fileID: 2100000, guid: 385ae48f4d6203243843b165aafdb768, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheel_pole_mat
+    second: {fileID: 2100000, guid: ea43869e1982e53479b7a3057c785a50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_plank_1_lamb_mat
+    second: {fileID: 2100000, guid: c286c9516eebb2940af2c2d2e421d95a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_plank_1_mat_2
+    second: {fileID: 2100000, guid: ecd301d1671716e40b34e21363ef5e8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_plank_2_lamb_mat
+    second: {fileID: 2100000, guid: 0198198d2b6482b4a9600879c5b9ed5d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_plank_3_lamb_mat
+    second: {fileID: 2100000, guid: 1efd742a246c5724eb1e37eca3f282c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_stick_1_lamb_mat2
+    second: {fileID: 2100000, guid: bb7d5507f7f5e7c4e9696006abb05074, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Take 001
+      takeName: Take 001
+      internalID: 1827226128182048838
+      firstFrame: 0
+      lastFrame: 4583
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 4.5
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 4.5
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

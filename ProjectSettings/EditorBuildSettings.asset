@@ -1,0 +1,313 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SceneBooter.unity
+    guid: d46e77f523a32fa4ca45565f10ac0d6b
+  - enabled: 1
+    path: Assets/Scenes/MainStages/MainScene3.unity
+    guid: 29541cef9c7377c428cfff960b9f55eb
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D101]Prologue-CS.unity
+    guid: 8ad4b9b08544b184a82dab841f15b3dd
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D102]Prologue-FR-CS.unity
+    guid: e51f3c4c96d0baa46b606d98676381cd
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D103]Morning-FR.unity
+    guid: e820f6cf76dd6054ca3116404c11190a
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D104]Morning-MG-KR.unity
+    guid: 7f90039521401424bb9a74b28988d081
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D105]Morning-CS-TR.unity
+    guid: 27e2ad80ed0f58f43a5b1fe953fd3928
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D106]Morning-FR.unity
+    guid: 9c5310ff562881740b5a10b42643f812
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D107]Morning-MG-E.unity
+    guid: ee3dc217ad56b1848af33832c5ae7ea2
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D108]Morning-FR.unity
+    guid: 7cf2ad22e928b4f48b7ac2349015f5d8
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D109]Afternoon-CS.unity
+    guid: 00b3ffaafb94f034c95a09eb087f6a25
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D110]Afternoon-FR.unity
+    guid: d45236dfea9e11b499c24bba714282c5
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D111]Afternoon-CS-BSS.unity
+    guid: 8ce3939c44c13334c9f3b24ebe1abe1f
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D112]Afternoon-MG-SS.unity
+    guid: 9530ebc630b21dd459061e78ecbe4f4e
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D113]Afternoon-CS-TR.unity
+    guid: d150f11e22a87324ebbfccd2df5c9710
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D114]Afternoon-FR.unity
+    guid: 578efc3ec37d97545aa907340845a2c4
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D115]Afternoon-CS-BGC.unity
+    guid: 37181b8132f57864da29833303c3fa7c
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D116]Afternoon-MG-GC.unity
+    guid: 6ecec82cdf8cc1d42870d26e1ac0e39e
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D117]Afternoon-CS-AGC.unity
+    guid: afb464dbff4d00149ba4d07d2a4b4857
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D118]Evening-CS-TS.unity
+    guid: 8d049ca98a4c41440b205af084e4d312
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D119]Evening-CS-BSC.unity
+    guid: 316153c365ca53d44870d4b5614cc7df
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D120]Evening-MG-SC.unity
+    guid: c7520f55965733a4097255efef76b31d
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D121]Evening-CS-BFC.unity
+    guid: d637d34613e4dbf4b815b82ac02735eb
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D122]Evening-MG-FC.unity
+    guid: 93b83aad39a43144da71eb4fa02dd748
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D123]Evening-CS-AFC.unity
+    guid: 4a5f7bb4b6ad700429e9fe086eac6082
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day1/[D124]Evening-FR.unity
+    guid: ab5d9e5ab72a3fd4e9efe7865818a8d7
+  - enabled: 0
+    path: Assets/Scenes/MainStages/Day2/[D200]IntroDay-CS.unity
+    guid: aea573e1b3c541e429f7a9111cb64006
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D201]Morning-CS.unity
+    guid: 6f50637cb038a3e43b1d7708e503a5f7
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D202]Morning-FR.unity
+    guid: 75d1aad4140579340858f62609b9474d
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/old[D202.1]Morning-MG-KR.unity
+    guid: 0c509483799bf7a4b931af3159c6b9ec
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/old[D202.2]Morning-MG-E.unity
+    guid: b3a327af45d02134992a87c52a6e2790
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D202.0]Morning-FR.unity
+    guid: 3a1d83fc67b2349428c89d86be6d2ee8
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D203]Morning-TR.unity
+    guid: dcfb46efbdea1a742b865c137914f107
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D204.1.1]Afternoon-CS-SS.unity
+    guid: 83bfd4537343628448d9f43cd6994fac
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/old[D204.1.2]Afternoon-MG-SS.unity
+    guid: 81adbd7e957cc6c47b678f6405ace03b
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D204.2.1]Afternoon-CS-GC.unity
+    guid: 46da7efe7909d934d969b2f6a3eed73f
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/old[D204.2.2]Afternoon-MG-GC.unity
+    guid: 9e3ff792dbd78264485dcaa137292e90
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D204]Afternoon-FR.unity
+    guid: 75aa4fccbc94cb945b3c2a925ae1d851
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D205]Evening-TS.unity
+    guid: aec4f3c905798414ba9a578cfef5cf3c
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D206]Evening-CS-BSC.unity
+    guid: a08f45aa159107d47af4be035dc1d9f9
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/old[D207.1]Evening-MG-SC.unity
+    guid: 154c41e3cceb0874e8377571643b1b5e
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/old[D207.2]Evening-MG-FC.unity
+    guid: d5acde41e73b2c3469498f366346cd55
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D207]Evening-FR.unity
+    guid: 0f6e17eba7b0d6e479088dd16a556497
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D208]Evening-CS.unity
+    guid: 45127ed3e3b49094e8125ae7cd1aeb41
+  - enabled: 0
+    path: Assets/Scenes/MainStages/Day3/[D300]IntroDay-CS.unity
+    guid: 91e16261194915a4388a0175836a52f7
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D301]Morning-CS.unity
+    guid: 95722133f0e4d884bbda065d3792732b
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/old[D302.1]Morning-MG-KR.unity
+    guid: 2d2295da971c1e9498a57daface9b06c
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/old[D302.2]Morning-MG-E.unity
+    guid: 4432003f61d4f144cba7f0a79884eeb6
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D302]Morning-FR.unity
+    guid: 067ef983811cce34587712c5a86d2f98
+  - enabled: 0
+    path: Assets/Scenes/MainStages/Day3/[D302]Morning-FR duplicate.unity
+    guid: 7bdbef256f16e5142afad79bdaefcde3
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D303]Morning-TR.unity
+    guid: 38c3c6f8e53dc7147954088dd3dfeac7
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D304.1.1]Afternoon-CS-SS.unity
+    guid: cb2ef47d60454f444a0c8599be7985fe
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/old[D304.1.2]Afternoon-MG-SS.unity
+    guid: 98d43e73bed1b414397d68d10954294e
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D304.2.1]Afternoon-CS-GC.unity
+    guid: 034d9a5877819b843bf648dd0cbf2e58
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/old[D304.2.2]Afternoon-MG-GC.unity
+    guid: 09c5cdc78906a5240af8abb73e8b6703
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D304]Afternoon-FR.unity
+    guid: ae5d7a6b089e3e34998128b3859bef2a
+  - enabled: 0
+    path: Assets/Scenes/MainStages/Day3/[D304]Afternoon-FR ahshahsdhada.unity
+    guid: f48d5f33738baf1409d3860b6c504df3
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D305]Evening-TS.unity
+    guid: dd03fb8ada18ad346a0e2ee33cd79ef8
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D306]Evening-CS-BSC.unity
+    guid: d120a25d4b3593f4d9f1cb6121348e1a
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/old[D307.1]Evening-MG-SC.unity
+    guid: ad5ebe37e9107054281b5d2232223d5d
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/old[D307.2]Evening-MG-FC.unity
+    guid: 2883f2248ae147847b1aed7ed1a90408
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D307]Evening-FR.unity
+    guid: f2c156c32f3e1dc468cd619f0a9e1316
+  - enabled: 0
+    path: Assets/Scenes/MainStages/Day3/[D307]Evening-FR hashdhahdsa.unity
+    guid: 036e65ff465af6940bfeb2f0aa7bed8b
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D308]Evening-CS.unity
+    guid: 1c3012fb90007f94caf2bf43130db1e1
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D400]IntroDay-CS.unity
+    guid: 5278d3e80a5ceba4c9c8698c47d87162
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D401]Morning-CS.unity
+    guid: 9232adff7c7afa649b6a87f672e9f09d
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/old[D402.1]Morning-MG-KR.unity
+    guid: 77b15aedc0c002d4596c70afd92650b9
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/old[D402.2]Morning-MG-E.unity
+    guid: d81d606779a0caa4b813a4ba3844c915
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D402]Morning-FR.unity
+    guid: 2a9a3ebcf6a4ced48a10cdd2e2d3ebb7
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D403]Morning-TR.unity
+    guid: 91b52a2c1d41a1447b5a247a65cfd543
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D404]Afternoon-CS-CN.unity
+    guid: d77a6a5d934a2554792931db7bfec2c6
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D405]Afternoon-MG-CN.unity
+    guid: 0a6252927ff783f4980b49b430a9fd42
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D407]Evening-TS.unity
+    guid: e88052d1b5673e34cb22cb2f2fc8d7f0
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D408]Evening-FR.unity
+    guid: 65e95050860b4e1448081be90e412c4c
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D409]Evening-CS-BSC.unity
+    guid: d7eb3dd0b3843ec4888b1a72ce845bbc
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/old[D409.1]Evening-MG-SC.unity
+    guid: f2d81ea07cf86d24eafef0da840190ba
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/old[D409.2]Evening-MG-FC.unity
+    guid: 3ec5708028781db45b2a9c500d7e5702
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D410]Evening-CS.unity
+    guid: 6cf590077b27c4945a42ce25b8354dd0
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day5/[D501]Epilogue-CS.unity
+    guid: 90249e4476d39f342ba3fcc781ecd689
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day5/[D502]Epilogue-MG.unity
+    guid: 0f344f52744f28b4a943619c0139a1d6
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day5/[D503.1]GoodMoralGoodMoney.unity
+    guid: 80777098510a08b42ae47d3f01a8fba3
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day5/[D503.2]GoodMoralBadMoney.unity
+    guid: cc875433609a877419abd514d7e01c57
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day5/[D503.3]BadMoralBadMoney.unity
+    guid: 04d1993379b4b78459ed050d53206170
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day5/[D503.4]BadMoralGoodMoney.unity
+    guid: 00a5d0f8c1eb5844395400ef26f74c4e
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day5/[D504]End.unity
+    guid: a1fd7d89f9241c44288ce3d626a42551
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D202.1]Morning-MG-KR.unity
+    guid: 388119083fe8c76469b60486cdc67c5c
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D202.2]Morning-MG-E.unity
+    guid: 710d08156032b3c43a9747c6d89ed6e2
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D204.1.2]Afternoon-MG-SS.unity
+    guid: a789ca27165a034439478839ce76466c
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D204.2.2]Afternoon-MG-GC.unity
+    guid: cbfdac8138f6be141922438b2f208a0b
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D207.1]Evening-MG-SC.unity
+    guid: b112b4d986e0db94db32bfe5a3eaf6ac
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day2/[D207.2]Evening-MG-FC.unity
+    guid: 4686657b7c2e2c242825b8e3732a1f12
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D302.1]Morning-MG-KR.unity
+    guid: 96705e15c14db4f49ab7e1188bc447a2
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D302.2]Morning-MG-E.unity
+    guid: ddf2e58fd8cfbd74ebbc02f30ab259e2
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D304.1.2]Afternoon-MG-SS.unity
+    guid: 04ec4ab9c8a5d8e469724b6aaf8f6de9
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D304.2.2]Afternoon-MG-GC.unity
+    guid: 71cfc136e85aa7043b8b508a7c2cf44b
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D307.1]Evening-MG-SC.unity
+    guid: ca98e2f54ce54b041a2b3654c49b8852
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day3/[D307.2]Evening-MG-FC.unity
+    guid: a95a399afb260c34180b75bb2ff8296b
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D402.1]Morning-MG-KR.unity
+    guid: 545cde6f3327bcb4593ae04a2d022f02
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D402.2]Morning-MG-E.unity
+    guid: 3094bda77eca5ca4d91eb9fd1149640f
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D409.1]Evening-MG-SC.unity
+    guid: dd4ca70a14f1a0e4d9fd400f6d3687db
+  - enabled: 1
+    path: Assets/Scenes/MainStages/Day4/[D409.2]Evening-MG-FC.unity
+    guid: edbd11b797205ba478afa1ca31388ed8
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+  m_UseUCBPForAssetBundles: 0

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39cc6c9006372bc42bbb4f93a28f5825, type: 3}
+  m_Name: Apple
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: Rice
+  itemName: Rice
+  icon: {fileID: 21300000, guid: 08dce9db6317a664ea9cdb819c9af73d, type: 3}
+  worldPrefab: {fileID: 6448806542245126274, guid: e2d9835c37b0ca74785f620126cb2e3f, type: 3}
+  itemType: 0
+  hungerRestoreAmount: 4
+  trashSize: 0
+  capacityCost: 0
+  cashValue: 0
+  debrisSize: 0
+  debrisPoints: 0

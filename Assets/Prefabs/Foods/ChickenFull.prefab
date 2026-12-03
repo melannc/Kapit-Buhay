@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8456282613941008535
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 28.459578
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.73
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -14.311934
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_Name
+      value: ChickenFull
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      propertyPath: m_TagString
+      value: Chicken
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6674266504093013115}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 821466295843530694}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8054797351535008487}
+  m_SourcePrefab: {fileID: 100100000, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+--- !u!1 &8762784322606253510 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 9493a76768f18e449bd3a953f800944f, type: 3}
+  m_PrefabInstance: {fileID: 8456282613941008535}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &6674266504093013115
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8762784322606253510}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.1678791, y: 0.07375623, z: 0.08477306}
+  m_Center: {x: -0.0059366226, y: 0.018118493, z: -0.0057883263}
+--- !u!114 &821466295843530694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8762784322606253510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72ecaa909cc1933488d481f560e1e213, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Food
+  hoverColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  holdColor: {r: 1, g: 0.5, b: 0, a: 1}
+  successColor: {r: 0, g: 1, b: 0, a: 1}
+  failColor: {r: 1, g: 0, b: 0, a: 1}
+--- !u!114 &8054797351535008487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8762784322606253510}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 546c15b1ff609e54ea74c1ed85a35b2b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FoodItem
+  itemData: {fileID: 11400000, guid: 740a72aab1a49a248a2c83e23c781239, type: 2}

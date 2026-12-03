@@ -1,0 +1,3 @@
+you can assign any of these BaseColor to any of the sack models
+
+for the insides, each sack has their designated texture map
